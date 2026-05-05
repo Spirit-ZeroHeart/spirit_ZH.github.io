@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jinhuan Song · Spirit_ZeroHeart</title>
+    <meta
+      name="description"
+      content="Jinhuan Song (Spirit_ZeroHeart) — personal page"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要内容</a>
+
+    <div class="page">
+      <header class="masthead" aria-label="站点标题">
+        <p class="eyebrow">个人主页 · 占位</p>
+        <h1 id="site-title">Jinhuan Song</h1>
+        <p class="handle" aria-label="常用昵称">Spirit_ZeroHeart</p>
+      </header>
+
+      <main id="main">
+        <section class="panel" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">联系</h2>
+          <p class="lede">之后可以在这里加项目、博客、社交网络等版块。</p>
+          <dl class="contact">
+            <div>
+              <dt>邮箱</dt>
+              <dd>
+                <a class="mailto" href="mailto:jp2023213360@gmail.com"
+                  >jp2023213360@gmail.com</a
+                >
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="panel placeholders" aria-label="占位区块">
+          <h2 class="sr-only">待补充</h2>
+          <ul class="tiles">
+            <li><span class="tile-label">Projects</span> 预留</li>
+            <li><span class="tile-label">Writing</span> 预留</li>
+            <li><span class="tile-label">Links</span> 预留</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="foot">
+        <p>© <span id="year"></span> Jinhuan Song</p>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
