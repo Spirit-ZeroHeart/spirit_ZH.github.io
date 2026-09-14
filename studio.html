@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Studio · Jinhuan Song</title>
+    <meta name="theme-color" content="#050506" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/studio.css" />
+  </head>
+  <body class="studio">
+    <div class="studio-shell">
+      <section id="lock" class="lock">
+        <h1>Studio</h1>
+        <p>
+          这里只给你用。访客看不到编辑入口，也不能改内容。Token 只保存在你这台电脑的浏览器里，不会写进仓库。
+        </p>
+        <ol>
+          <li>打开 GitHub → Settings → Developer settings → Fine-grained tokens。</li>
+          <li>只授权仓库 <code>spirit_ZH.github.io</code>。</li>
+          <li>Permissions 里把 Contents 设为 Read and write。</li>
+          <li>把 token 粘贴到下面，连接一次即可。</li>
+        </ol>
+        <label>
+          Fine-grained token
+          <input id="token" type="password" autocomplete="off" spellcheck="false" />
+        </label>
+        <div class="row">
+          <button id="connect" type="button">连接仓库</button>
+        </div>
+      </section>
+
+      <section id="app" hidden>
+        <div class="studio-top">
+          <h1>维护内容</h1>
+          <a href="./">返回站点</a>
+        </div>
+        <div class="tabs">
+          <button type="button" data-pane="profile" class="is-on">主页资料</button>
+          <button type="button" data-pane="posts">博客文章</button>
+        </div>
+
+        <div id="pane-profile">
+          <form id="profile-form" class="editor-grid"></form>
+          <div class="row" style="margin-top: 1rem">
+            <button id="save-profile" type="button">发布主页</button>
+          </div>
+        </div>
+
+        <div id="pane-posts" hidden>
+          <div class="editor-grid is-posts">
+            <aside class="post-side">
+              <button id="new-post" type="button" class="ghost">新建文章</button>
+              <div id="post-list"></div>
+            </aside>
+            <div class="editor-grid">
+              <label>标题<input id="post-title" /></label>
+              <label>路径 slug<input id="post-slug" placeholder="hello" /></label>
+              <label>日期<input id="post-date" type="date" /></label>
+              <label>摘要<textarea id="post-summary"></textarea></label>
+              <label class="check"><input id="post-draft" type="checkbox" />草稿（不出现在公开博客）</label>
+              <label>正文 Markdown<textarea id="post-body" class="body-field"></textarea></label>
+              <label class="file-btn">插入图片<input id="image" type="file" accept="image/*" hidden /></label>
+              <div>
+                <p class="field-label">预览</p>
+                <div id="preview" class="preview prose"></div>
+              </div>
+              <div class="row">
+                <button id="save-posts" type="button">发布文章</button>
+                <button id="delete-post" type="button" class="ghost">删除文章</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top: 1.5rem">
+          <button id="logout" type="button" class="ghost">退出 Studio</button>
+        </div>
+      </section>
+
+      <p id="status" class="status" role="status"></p>
+    </div>
+    <script type="module" src="js/studio.js"></script>
+  </body>
+</html>

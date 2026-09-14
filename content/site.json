@@ -1,0 +1,37 @@
+{
+  "name": "Jinhuan Song",
+  "handle": "Spirit_ZeroHeart",
+  "github": "Spirit-ZeroHeart",
+  "email": "jp2023213360@gmail.com",
+  "role": "清华 AIR 实习生",
+  "bio": "目前在清华大学智能产业研究院（AIR）实习，也在继续了解 AI 与系统方面的工作。",
+  "interests": [
+    "AI Systems",
+    "AI Native Games",
+    "Agents",
+    "World Model",
+    "LLM",
+    "Post-training",
+    "Reinforcement Learning"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Spirit-ZeroHeart"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:jp2023213360@gmail.com"
+    }
+  ],
+  "projects": [],
+  "widgets": {
+    "contributions": true,
+    "stats": false
+  },
+  "repo": {
+    "owner": "Spirit-ZeroHeart",
+    "name": "spirit_ZH.github.io",
+    "branch": "main"
+  }
+}

@@ -6,53 +6,43 @@
     <title>Jinhuan Song · Spirit_ZeroHeart</title>
     <meta
       name="description"
-      content="Jinhuan Song (Spirit_ZeroHeart) — personal page"
+      content="Jinhuan Song，清华 AIR 实习生。关注 AI Systems、Agents、LLM 与强化学习。"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <meta name="theme-color" content="#050506" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111114'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-size='30' font-family='ui-sans-serif,system-ui' fill='%23f5f5f7'%3ES%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="preconnect" href="https://ghchart.rshah.org" />
+    <link rel="preconnect" href="https://github-readme-stats.vercel.app" />
   </head>
   <body>
     <a class="skip" href="#main">跳到主要内容</a>
 
-    <div class="page">
-      <header class="masthead" aria-label="站点标题">
-        <p class="eyebrow">个人主页 · 占位</p>
-        <h1 id="site-title">Jinhuan Song</h1>
-        <p class="handle" aria-label="常用昵称">Spirit_ZeroHeart</p>
-      </header>
+    <header class="chrome chrome-solid" aria-label="站点导航">
+      <a class="wordmark" id="wordmark" href="#/">Jinhuan Song</a>
+      <nav class="seg" id="seg" aria-label="模式">
+        <a href="#/" data-mode="home">主页</a>
+        <a href="#/blog" data-mode="blog">博客</a>
+      </nav>
+    </header>
 
-      <main id="main">
-        <section class="panel" aria-labelledby="contact-heading">
-          <h2 id="contact-heading">联系</h2>
-          <p class="lede">之后可以在这里加项目、博客、社交网络等版块。</p>
-          <dl class="contact">
-            <div>
-              <dt>邮箱</dt>
-              <dd>
-                <a class="mailto" href="mailto:jp2023213360@gmail.com"
-                  >jp2023213360@gmail.com</a
-                >
-              </dd>
-            </div>
-          </dl>
-        </section>
+    <main id="main" class="shell">
+      <div id="stage" class="stage">
+        <p class="empty">正在载入</p>
+      </div>
+    </main>
 
-        <section class="panel placeholders" aria-label="占位区块">
-          <h2 class="sr-only">待补充</h2>
-          <ul class="tiles">
-            <li><span class="tile-label">Projects</span> 预留</li>
-            <li><span class="tile-label">Writing</span> 预留</li>
-            <li><span class="tile-label">Links</span> 预留</li>
-          </ul>
-        </section>
-      </main>
+    <footer class="foot">
+      <p>© <span id="year"></span> <span id="owner">Jinhuan Song</span></p>
+    </footer>
 
-      <footer class="foot">
-        <p>© <span id="year"></span> Jinhuan Song</p>
-      </footer>
-    </div>
-
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
+    <noscript>
+      <p class="empty" style="width: min(1080px, calc(100% - 2.5rem)); margin: 2rem auto;">
+        需要启用 JavaScript 才能查看主页与博客。
+      </p>
+    </noscript>
+    <script type="module" src="js/app.js"></script>
   </body>
 </html>
